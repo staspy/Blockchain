@@ -1,0 +1,29 @@
+{
+  "contract": "0x78fEf8Cbdf423d8124F2E4Cf06CBa8625aE7A32D",
+  "proposal1": {
+    "createTx": "0x340a347525201011063fa9bd7bebba0a59a8f36a4b0d97f781cfce4f8ce3db05",
+    "votes": [
+      "0x58585e3550087eb615fe52b7d570d0e4447b5bb36030645cda50e90610ac0bb1",
+      "0x8241da57fe3bc6259113d8e54c8e88935f3d650adaf5da9fd7be7a139b9c1844",
+      "0x3c5f3273767baf37c86129e0163556f0cecce7adae779fc73f0af106e71973ed"
+    ]
+  },
+  "transfer1": {
+    "createTx": "0x02109f767f651945c582d222f28c2cd9f423cb6e11011a8cb3f2a039fced0f9e",
+    "approvals": [
+      "0x3dd1abeca7f5949e7d2fb772ddbc71e8c0e08ac730d0ad033da37020055ac533",
+      "0x3ebc7e0409bf3c5f3e2f1f6e8b864cf41a3d37d3eeb42e96df6cddea458b803e"
+    ],
+    "newFounder": "0x9427ce92FCc249bBAe6c53f79fD69005f6754892",
+    "amount": "100"
+  },
+  "proposal2": {
+    "createTx": "0x159971d95124e8744ca4aa6e4b6d3e4158b4d2e646587b8a2143d8243533f78d",
+    "votes": [
+      "0xff8069a9d6eafe025e575c1a2cdd48280e7f8b8b5ff8adcd343e6b66ce1730cc",
+      "0x3fdf46ebf29a3855515dea044b18d60c7ed47f9c77d0b4f5a942a98cbd667109"
+    ],
+    "finalizeTx": "0xf69a7d2320b03fd0b23b09f217bae11b48e642889604eea853999b4ca9d05005"
+  },
+  "completedAt": "2026-12-08T08:00:49.997Z"
+}

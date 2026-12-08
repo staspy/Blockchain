@@ -1,0 +1,19 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "contract": "0x78fEf8Cbdf423d8124F2E4Cf06CBa8625aE7A32D",
+  "deployTx": "0xa73475f9e148bf0afaedffb4b569ecf61356d604c4135ecd09198e510cb3dd9f",
+  "deployBlock": 12294137,
+  "deployer": "0x1D4a1C1870435670E1599199E049Ea87130e8582",
+  "founders": [
+    "0x1D4a1C1870435670E1599199E049Ea87130e8582",
+    "0xb915FaCe2D2f0299896997269a2ffD571BC74919",
+    "0x8743475B3c57c71F093A9433f3b3B27C0313BE9d"
+  ],
+  "votes": [
+    "400",
+    "350",
+    "250"
+  ],
+  "deployedAt": "2026-12-08T07:56:39.504Z"
+}
